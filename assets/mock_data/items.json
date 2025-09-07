@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ew001",
+    "name": "Old Laptop",
+    "categoryId": "cat001",
+    "description": "A used or broken laptop containing valuable metals and components that need proper recycling.",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "points": 100,
+    "createdAt": "2025-09-03T18:00:00Z"
+  },
+  {
+    "id": "ew002",
+    "name": "Phone Battery",
+    "categoryId": "cat002",
+    "description": "Lithium-ion phone batteries that require careful disposal due to chemical hazards.",
+    "imageUrl": "https://images.unsplash.com/photo-1555231955-1d828520d35f",
+    "points": 50,
+    "createdAt": "2025-09-03T18:05:00Z"
+  },
+  {
+    "id": "ew003",
+    "name": "Phone Cover",
+    "categoryId": "cat003",
+    "description": "Plastic or silicone phone covers which are non-biodegradable and should be recycled appropriately.",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+    "points": 10,
+    "createdAt": "2025-09-03T18:10:00Z"
+  },
+  {
+    "id": "ew004",
+    "name": "CRT Monitor",
+    "categoryId": "cat004",
+    "description": "Older style cathode ray tube monitors which contain hazardous substances like lead and phosphors.",
+    "imageUrl": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+    "points": 120,
+    "createdAt": "2025-09-03T18:15:00Z"
+  },
+  {
+    "id": "ew005",
+    "name": "Keyboard",
+    "categoryId": "cat005",
+    "description": "Electronic keyboards from computers with plastic, metal, and circuit components to recycle.",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+    "points": 30,
+    "createdAt": "2025-09-03T18:20:00Z"
+  },
+  {
+    "id": "ew006",
+    "name": "Wireless Router",
+    "categoryId": "cat006",
+    "description": "Wireless internet routers containing circuit boards and electronic components suitable for recycling.",
+    "imageUrl": "https://images.unsplash.com/photo-1519985176271-adb1088fa94c",
+    "points": 75,
+    "createdAt": "2025-09-03T18:25:00Z"
+  },
+  {
+    "id": "ew007",
+    "name": "Desktop Printer",
+    "categoryId": "cat007",
+    "description": "Printers with plastic and electronic parts, requiring proper e-waste handling to avoid toxins release.",
+    "imageUrl": "https://images.unsplash.com/photo-1536305031485-c2d3eea78f3a",
+    "points": 90,
+    "createdAt": "2025-09-03T18:30:00Z"
+  },
+  {
+    "id": "ew008",
+    "name": "Mobile Phone",
+    "categoryId": "cat002",
+    "description": "Small handheld communication devices with valuable metals and complex circuitry needing responsible recycling.",
+    "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "points": 110,
+    "createdAt": "2025-09-03T18:35:00Z"
+  },
+  {
+    "id": "ew009",
+    "name": "External Hard Drive",
+    "categoryId": "cat005",
+    "description": "Storage devices containing electronic boards and metals to be recovered during e-waste processing.",
+    "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "points": 80,
+    "createdAt": "2025-09-03T18:40:00Z"
+  },
+  {
+    "id": "ew010",
+    "name": "Old TV",
+    "categoryId": "cat004",
+    "description": "Television sets including CRT and LCD types which should be carefully recycled to prevent hazardous waste.",
+    "imageUrl": "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0",
+    "points": 130,
+    "createdAt": "2025-09-03T18:45:00Z"
+  },
+  {
+    "id": "ew011",
+    "name": "Battery Charger",
+    "categoryId": "cat007",
+    "description": "Chargers for phones and other devices containing electronic components that should be recycled.",
+    "imageUrl": "https://images.unsplash.com/photo-1549924231-f129b911e442",
+    "points": 40,
+    "createdAt": "2025-09-03T18:50:00Z"
+  },
+  {
+    "id": "ew012",
+    "name": "Tablet Device",
+    "categoryId": "cat002",
+    "description": "Touchscreen tablet devices with recyclable batteries and circuit components.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "points": 105,
+    "createdAt": "2025-09-03T18:55:00Z"
+  },
+  {
+    "id": "ew013",
+    "name": "Digital Camera",
+    "categoryId": "cat005",
+    "description": "Compact digital cameras with electronic and mechanical parts that can be recycled safely.",
+    "imageUrl": "https://images.unsplash.com/photo-1519183071298-a2962cc5483b",
+    "points": 85,
+    "createdAt": "2025-09-03T19:00:00Z"
+  },
+  {
+    "id": "ew014",
+    "name": "Wireless Mouse",
+    "categoryId": "cat005",
+    "description": "Wireless computer mouse with batteries and circuit boards for proper electronic disposal.",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "points": 25,
+    "createdAt": "2025-09-03T19:05:00Z"
+  },
+  {
+    "id": "ew015",
+    "name": "Phone Screen Protector",
+    "categoryId": "cat003",
+    "description": "Plastic and glass screen protectors that should not be thrown into landfill but recycled carefully.",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+    "points": 15,
+    "createdAt": "2025-09-03T19:10:00Z"
+  }
+]

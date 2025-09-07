@@ -1,0 +1,146 @@
+{
+  "categories": [
+    {
+      "id": "basics",
+      "name": "E-Waste Basics",
+      "description": "Learn the fundamentals of electronic waste and its impact"
+    },
+    {
+      "id": "recycling",
+      "name": "Recycling & Management",
+      "description": "Best practices for recycling and managing e-waste"
+    },
+    {
+      "id": "environmental",
+      "name": "Environmental Impact",
+      "description": "Understanding the environmental consequences of e-waste"
+    },
+    {
+      "id": "local",
+      "name": "Local Initiatives",
+      "description": "E-waste management in Uganda and Africa"
+    }
+  ],
+  "content": [
+    {
+      "id": "ewaste-basics-kids",
+      "title": "What is E-WASTE Pollution? | The Dr Binocs Show | Peekaboo Kidz",
+      "description": "Educational video explaining e-waste pollution, causes, and environmental hazards aimed at kids.",
+      "type": "video",
+      "contentUrl": "https://youtu.be/MQLadfsvfLo",
+      "thumbnailUrl": "https://img.youtube.com/vi/MQLadfsvfLo/maxresdefault.jpg",
+      "categoryIds": ["basics", "environmental"],
+      "duration": 360,
+      "author": "Peekaboo Kidz",
+      "publishDate": "2024-01-15T00:00:00Z",
+      "difficultyLevel": "beginner"
+    },
+    {
+      "id": "global-ewaste-problem",
+      "title": "Wasted: 50 million tonnes of e-waste every year",
+      "description": "UN Environment Programme video explaining global e-waste problems and recycling challenges.",
+      "type": "video",
+      "contentUrl": "https://youtu.be/5k-PR4y_ng0",
+      "thumbnailUrl": "https://img.youtube.com/vi/5k-PR4y_ng0/maxresdefault.jpg",
+      "categoryIds": ["environmental", "recycling"],
+      "duration": 180,
+      "author": "UN Environment Programme",
+      "publishDate": "2023-11-20T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    },
+    {
+      "id": "cartoon-guide",
+      "title": "Your Ultimate Guide to E-Waste | Cartoon Network Africa",
+      "description": "Fun and engaging video on e-waste awareness from Cartoon Network Africa for young audiences.",
+      "type": "video",
+      "contentUrl": "https://youtu.be/BufgD2NpFDw",
+      "thumbnailUrl": "https://img.youtube.com/vi/BufgD2NpFDw/maxresdefault.jpg",
+      "categoryIds": ["basics"],
+      "duration": 240,
+      "author": "Cartoon Network Africa",
+      "publishDate": "2023-09-10T00:00:00Z",
+      "difficultyLevel": "beginner"
+    },
+    {
+      "id": "expert-explanation",
+      "title": "E-Waste Explained By A Sustainability Expert",
+      "description": "Detailed explanation of e-waste by a sustainability expert covering impacts and solutions.",
+      "type": "video",
+      "contentUrl": "https://youtu.be/_Y2ePj3wr8M",
+      "thumbnailUrl": "https://img.youtube.com/vi/_Y2ePj3wr8M/maxresdefault.jpg",
+      "categoryIds": ["environmental", "recycling"],
+      "duration": 480,
+      "author": "Sustainability Expert",
+      "publishDate": "2023-12-05T00:00:00Z",
+      "difficultyLevel": "advanced"
+    },
+    {
+      "id": "uganda-documentary",
+      "title": "Documentary: E-waste Management in Uganda - NEMA",
+      "description": "Documentary focusing on e-waste management efforts in Uganda by NEMA.",
+      "type": "video",
+      "contentUrl": "https://youtu.be/HkCPzf71kPU",
+      "thumbnailUrl": "https://img.youtube.com/vi/HkCPzf71kPU/maxresdefault.jpg",
+      "categoryIds": ["local", "recycling"],
+      "duration": 1800,
+      "author": "NEMA Uganda",
+      "publishDate": "2023-08-15T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    },
+    {
+      "id": "training-course",
+      "title": "E-waste awareness online training course",
+      "description": "Online course providing awareness training on e-waste management.",
+      "type": "article",
+      "contentUrl": "https://www.punyamacademy.com/course/ohsa/e-waste-management-awareness-training",
+      "categoryIds": ["recycling"],
+      "author": "Punya Academy",
+      "publishDate": "2024-01-10T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    },
+    {
+      "id": "epa-guide",
+      "title": "E-Waste Management: A Guide to Sustainable Practices",
+      "description": "Comprehensive guide on sustainable e-waste management practices by the EPA.",
+      "type": "article",
+      "contentUrl": "https://www.epa.gov/smm-electronics/electronics-donation-and-recycling",
+      "categoryIds": ["recycling", "environmental"],
+      "author": "US EPA",
+      "publishDate": "2024-02-01T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    },
+    {
+      "id": "responsible-recycling",
+      "title": "How to Recycle E-Waste Responsibly",
+      "description": "Tips and guidelines for responsible e-waste recycling.",
+      "type": "article",
+      "contentUrl": "https://www.recycleacrossamerica.org/recycle-e-waste",
+      "categoryIds": ["recycling"],
+      "author": "Recycle Across America",
+      "publishDate": "2023-10-20T00:00:00Z",
+      "difficultyLevel": "beginner"
+    },
+    {
+      "id": "environmental-impact",
+      "title": "The Environmental Impact of E-Waste",
+      "description": "Article discussing the environmental consequences of improper e-waste disposal.",
+      "type": "article",
+      "contentUrl": "https://www.nationalgeographic.com/environment/article/e-waste-electronic-waste-environmental-impact",
+      "categoryIds": ["environmental"],
+      "author": "National Geographic",
+      "publishDate": "2023-11-30T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    },
+    {
+      "id": "ewaste-statistics",
+      "title": "E-Waste Facts and Statistics",
+      "description": "Statistical data and facts about global e-waste generation and management.",
+      "type": "article",
+      "contentUrl": "https://www.statista.com/topics/2436/electronic-waste-e-waste/",
+      "categoryIds": ["environmental", "basics"],
+      "author": "Statista",
+      "publishDate": "2024-01-01T00:00:00Z",
+      "difficultyLevel": "intermediate"
+    }
+  ]
+}

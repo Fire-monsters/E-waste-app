@@ -1,0 +1,68 @@
+[
+  { 
+  "id": "1", 
+  "name": "Metal", 
+  "icon": "🔩" },
+
+  { "id": "6", "name": "Batteries", "icon": "🔋" },
+  { "id": "7", "name": "Phones", "icon": "📱" },
+
+
+  { 
+    "id": "8", 
+    "name": "Computers", 
+    "icon": "🖥️" 
+  },
+  
+  {
+    "id": "cat001",
+    "name": "Large Household Appliances",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Washing_machine_icon.svg/1024px-Washing_machine_icon.svg.png"
+  },
+  {
+    "id": "cat002",
+    "name": "Small Household Appliances",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2737/2737035.png"
+  },
+  {
+    "id": "cat003",
+    "name": "IT and Telecommunication Equipment",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2838/2838912.png"
+  },
+  {
+    "id": "cat004",
+    "name": "Consumer Equipment",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2981/2981235.png"
+  },
+  {
+    "id": "cat005",
+    "name": "Lighting Equipment",
+    "icon": "https://cdn-icons-png.flaticon.com/512/616/616408.png"
+  },
+  {
+    "id": "cat006",
+    "name": "Electrical and Electronic Tools",
+    "icon": "https://cdn-icons-png.flaticon.com/512/7280/7280222.png"
+  },
+  {
+    "id": "cat007",
+    "name": "Toys, Leisure and Sports Equipment",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2102/2102926.png"
+  },
+  {
+    "id": "cat008",
+    "name": "Medical Devices",
+    "icon": "https://cdn-icons-png.flaticon.com/512/3305/3305839.png"
+  },
+  {
+    "id": "cat009",
+    "name": "Monitoring and Control Instruments",
+    "icon": "https://cdn-icons-png.flaticon.com/512/989/989102.png"
+  },
+  {
+    "id": "cat010",
+    "name": "Automatic Dispensers",
+    "icon": "https://cdn-icons-png.flaticon.com/512/3064/3064197.png"
+  }
+
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886660632551",
+    "project_id": "e-waste-91023",
+    "storage_bucket": "e-waste-91023.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886660632551:android:1aae39d840ce656b033742",
+        "android_client_info": {
+          "package_name": "com.example.e_waste_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAxfvBnV64tt9JNfOaKFo3y0RDaI5r1b8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
